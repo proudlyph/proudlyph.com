@@ -298,5 +298,17 @@
     "profile": true,
     "category": "Publishing partner",
     "details": "Victoria Carlos Publishing presents digital book experiences using OUR PAGES technology. The books are the publisher’s publications; ProudlyPH showcases the publishing work as a partner."
+  },
+  {
+    "id": 32,
+    "slug": "the-holy-bible",
+    "name": "The Holy Bible",
+    "owner": "BARBPH / BUILD",
+    "summary": "Digital King James Bible with all 66 books, realistic page turns, verse and topic search, bookmarks, adjustable text and dark mode.",
+    "destination": "https://theholybible.proudlyph.com/",
+    "published": true,
+    "profile": true,
+    "category": "Digital publishing",
+    "details": "A digital King James Version Bible powered by Pages Technology, featuring a tactile book-style reading experience, search by verse or topic, bookmarks, adjustable text and dark mode."
   }
 ]
